@@ -1,0 +1,4 @@
+project_id = "twmzzgirnwyfcpiwaaqd"
+
+[functions.babyblendss-admin]
+verify_jwt = false

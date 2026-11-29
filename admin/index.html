@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow"><title>BabyBlendss · Admin</title>
+  <link rel="stylesheet" href="/admin/admin.css">
+  <script src="/config.js"></script><script type="module" src="/admin/admin.js"></script>
+</head>
+<body>
+  <header><a href="/" class="brand">BB <span>BabyBlendss</span></a><span>STORE ADMIN</span></header>
+  <main>
+    <section class="login" data-login>
+      <span class="eyebrow">PRIVATE STORE ACCESS</span><h1>Welcome back</h1>
+      <p>Sign in with a BabyBlendss admin account. Admin access is checked server-side.</p>
+      <form data-login-form>
+        <label>Email<input type="email" name="email" required autocomplete="username"></label>
+        <label>Password<input type="password" name="password" required autocomplete="current-password"></label>
+        <button>Sign in</button><p role="status" data-login-status></p>
+      </form>
+    </section>
+    <section data-dashboard hidden>
+      <div class="heading"><div><span class="eyebrow">OVERVIEW</span><h1>Store dashboard</h1></div><button class="secondary" data-sign-out>Sign out</button></div>
+      <nav aria-label="Admin sections"><button data-tab="orders">Orders & payments</button><button data-tab="products">Products & stock</button><button data-tab="shipments">Shipments</button></nav>
+      <p role="status" data-admin-status></p><div data-panel></div>
+    </section>
+  </main>
+</body>
+</html>
