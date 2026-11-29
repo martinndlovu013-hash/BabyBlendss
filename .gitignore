@@ -1,0 +1,8 @@
+config.js
+config.local.js
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.DS_Store
